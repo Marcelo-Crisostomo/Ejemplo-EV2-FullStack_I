@@ -1,0 +1,30 @@
+# Compiled Java
+target/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+.claude
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# H2 file-based databases (generadas por ms-inventario, ms-contratos, ms-inyeccion, ms-facturacion)
+data/
+*/data/
+*.mv.db
+*.trace.db
+*.lock.db
+
+# OS
+Thumbs.db
+.DS_Store
